@@ -1,0 +1,146 @@
+.body{
+    font-family: arial;
+    text-align: center;
+    align-items: center;
+    
+}
+header{
+    background-color: #3d3d3a;
+    color: white;
+    align-items: center;
+    flex-direction: column;
+    display: flex;
+    white-space: nowrap;
+}
+.logo{
+    width: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.titulo{ 
+    display:flex;
+    align-items: center;
+} 
+a{
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+    color: white;
+    border:black;
+    border-radius: 5px;
+    padding: 10px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+    box-shadow:0 2px 5px #302d2d;
+    gap: 20px;
+}
+a:hover{
+    background-color: #3d3d3a;
+    color: white;
+    box-shadow: #302d2d;
+}
+
+.menu {
+    text-align: center;
+    position: relative;
+}
+.container{
+    align-items: center;
+    text-align: center;
+}
+.section{
+    align-items: center;
+    text-align: center;
+}
+.mensaje{
+    width: 340px;
+    align-items: center;
+    height: 150px;
+}
+.contacto{
+    align-items: center;
+    text-align: center;
+}
+.windows{
+    align-items: center;
+    text-align: center;
+}
+.dns{
+    align-items: center;
+    text-align: center;
+}
+.dhcp{
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+}
+
+.esquema{
+    align-items: center;
+    text-align: center;
+}
+.inicio{
+    align-items: center;
+    text-align: center;
+}
+
+
+.tabla{
+    align-items: center;
+    text-align: center;
+
+}
+.lista{
+    align-items: center;
+    text-align: center;
+    list-style-position: inside;
+}
+.bloque-dhcp{
+    text-align: center;
+    margin-top: 20px;
+}
+.imagen{
+    max-width: 80%;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+.equipo {
+    text-align: center;
+    margin-top: 20px;
+  }
+  .config {
+    margin: 0 auto;
+    border-collapse: separate;
+    border-spacing: 40px 20px;
+  }
+  
+  .config th {
+    width: 300px;
+    vertical-align: top;
+    text-align: left;
+    border: 1px solid #ddd;   
+    border-radius: 10px;
+    padding: 15px;
+    background-color: #f8f8f8;
+  }
+  
+  .config h2 {
+    text-align: center;
+    margin-bottom: 5px;
+  }
+  
+  .config p {
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 10px;
+  }
+  
+  .config ul {
+    padding-left: 20px;
+    list-style-type: disc;
+  }
+  
